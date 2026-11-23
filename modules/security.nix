@@ -32,6 +32,9 @@
         '';
         mode = "0440";
       };
+      # TODO FIXME permissions issue, need to create custom read-only version
+      # brumal.git.config.credential.helper = "store --file ${config.age.secrets.git-credentials.path}";
+      brumal.git.config.credential.helper = "cache --timeout 3600";
 
       # TODO Make more robust like use slam after some timeout
       systemd.user.services.tomb-close = {

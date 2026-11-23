@@ -15,4 +15,8 @@ in
     publicKeys = keys.all;
     armor = true;
   };
+  "git-credentials.age" = {
+    publicKeys = keys.all;
+    armor = true;
+  };
 }

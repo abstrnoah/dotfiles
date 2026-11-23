@@ -35,6 +35,11 @@
           owner = ownerName;
           group = config.brumal.sudoGroup;
         };
+        age.secrets.git-credentials = {
+          file = ../secrets/git-credentials.age;
+          owner = ownerName;
+          group = config.brumal.sudoGroup;
+        };
       };
     }
   );
