@@ -133,8 +133,8 @@
           };
 
           memory."" = {
-            format = " %percentage_used";
-            decimals = "0";
+            format = " %used:%available";
+            decimals = "1";
           };
 
           volume.master = {
