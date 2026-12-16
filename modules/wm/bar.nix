@@ -11,7 +11,8 @@
         order = [
           "read_file null"
           "disk /"
-          "path_exists vpn"
+          "path_exists vpn-mullvad"
+          "path_exists vpn-tun"
           "ipv6"
           "wireless _first_"
           "ethernet _first_"
@@ -57,10 +58,16 @@
             format_down = "󰈂";
           };
 
-          path_exists.vpn = {
+          path_exists.vpn-mullvad = {
             path = "/proc/sys/net/ipv4/conf/wg0-mullvad";
-            format = "󰿂";
-            format_down = "󰌊";
+            format = "󰿂 wg-m";
+            format_down = "󰌊 wg-m";
+          };
+
+          path_exists.vpn-tun = {
+            path = "/proc/sys/net/ipv4/conf/tun0";
+            format = "󰿂 tun";
+            format_down = "󰌊 tun";
           };
 
           battery.all = {
